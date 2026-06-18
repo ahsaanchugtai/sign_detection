@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>
+ASL Recognition System
+</title>
+
+<link rel="stylesheet"
+href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+	<h1>ASL Recognition System Pro</h1>
+
+	<main class="grid">
+		<section class="left">
+			<div class="camera-wrap">
+				<video id="video" autoplay playsinline></video>
+				<canvas id="canvas" style="display:none;"></canvas>
+			</div>
+		</section>
+
+		<aside class="right">
+			<div class="card small">
+				<h2>Prediction</h2>
+				<div id="prediction">Waiting...</div>
+			</div>
+
+			<div class="card small">
+				<h2>Confidence</h2>
+				<div id="confidence">0%</div>
+			</div>
+
+			<div class="card small">
+				<h2>Status</h2>
+				<div id="status">Idle</div>
+			</div>
+
+			<div class="card small">
+				<h2>Suggestions</h2>
+				<ul id="suggestions" class="suggestions-list"></ul>
+			</div>
+		</aside>
+	</main>
+
+	<section class="sentence-area">
+		<h2>Sentence Builder</h2>
+		<textarea id="sentence" readonly></textarea>
+		<div class="buttons">
+			<button id="speakBtn">Speak</button>
+			<button id="clearBtn">Clear</button>
+			<button id="downloadBtn">Download TXT</button>
+		</div>
+	</section>
+
+</div>
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+
+<script src="app.js"></script>
+
+</body>
+
+</html>
